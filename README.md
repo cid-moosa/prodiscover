@@ -61,13 +61,6 @@ A pixel-faithful, bit-exact native 64-bit desktop forensic suite reconstructing 
 
 This software is an educational and forensic-grade reconstruction of the legacy ProDiscover 7.x forensic suite (originally developed by Technology Pathways / ARC Group). Built from reverse-engineered PE binary resources, dialog structures, and official forensic manual specifications, it eliminates all legacy 16/32-bit driver dependencies and runs natively on modern 64-bit operating systems.
 
-### Key Highlights
-- **100% Native Desktop Software:** Zero localhost web servers, zero browser wrappers, zero third-party telemetry. Pure native desktop application.
-- **Bit-by-Bit Raw Disk Acquisition (0.00% Data Loss):** Direct block-level streaming with Win32DeviceStream, sector-aligned I/O (512-byte boundaries), bad sector zero-fill fault tolerance, and verifiable SHA1/MD5 differential matches.
-- **Pixel-Faithful Classic UI:** Windows Classic (#ECE9D8) palette, 3-pane forensic workspace (Content Tree, File Table, Dual-pane Hex/ASCII Data Inspector), authentic ProDiscover icons, and original dialog layouts (Dialog 142 Capture Image, Dialog 131 File View, Search, Copy Disk).
-
----
-
 ## Features & Forensic Capabilities
 
 ### 1. Bit-Stream Disk Acquisition & Imaging
