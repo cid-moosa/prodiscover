@@ -19,7 +19,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
   <img src="https://img.shields.io/badge/Go-1.22+-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go 1.22+" />
-  <img src="https://img.shields.io/badge/License-Educational%20%2F%20Research-blue.svg?style=flat-square" alt="License" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License" />
   <a href="https://github.com/cid-moosa/prodiscover/issues">
     <img src="https://img.shields.io/github/issues/cid-moosa/prodiscover?style=flat-square&color=orange" alt="Open Issues" />
   </a>
@@ -180,7 +180,7 @@ The acquisition engine was rigorously validated through automated differential t
 
 ## License & Legal Notice
 
-This project is developed for educational, academic, and forensic research purposes. ProDiscover is a registered trademark of its respective owners. This implementation represents an independent modern clean-room reconstruction engineered to ensure compatibility and training continuity on modern 64-bit operating systems.
+Licensed under the [MIT License](LICENSE). This project is developed for educational, academic, and forensic research purposes. ProDiscover is a registered trademark of its respective owners. This implementation represents an independent modern clean-room reconstruction engineered to ensure compatibility and training continuity on modern 64-bit operating systems.
 
 ---
 
